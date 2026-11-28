@@ -30,7 +30,7 @@
 | Camunda 8, n8n, HTTP connectors | ✓ | ✓ | ✓ |
 | Offline PWA, EN/DE/PL, WCAG 2.1 AA | ✓ | ✓ | ✓ |
 
-The Free plan needs no registration and no license key. Paid plans are unlocked with an offline-verifiable license key bound to your instance (**Settings → License** in the app). License keys work in air-gapped networks.
+The Free plan needs no registration and no license key. Paid plans are unlocked with an offline-verifiable license key bound to your instance (**Settings → License** in the app). License keys work in air-gapped networks. The Free plan covers one instance (one database) per organisation, including any development, test or staging instance; each additional instance needs its own license key. h2l is intended for business use only.
 
 ---
 
@@ -129,4 +129,4 @@ cosign verify ghcr.io/dariuszkusz/h2l:1.0.0 \
 
 ## License
 
-h2l is proprietary software. Use of the Docker image is governed by the [h2l End User License Agreement](LICENSE). The Free plan may be used at no cost within its limits; paid plans require a valid license key.
+h2l is proprietary software. Use of the Docker image is governed by the [h2l End User License Agreement](LICENSE). The Free plan may be used at no cost within its limits; paid plans require a valid license key. Personal data processed for licensing and sales is described in the [Privacy Policy](PRIVACY.md). Licensing enquiries: kuszynski.darek@gmail.com.
