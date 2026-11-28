@@ -1,0 +1,91 @@
+h2l END USER LICENSE AGREEMENT (EULA)
+Version 1.0 — 2026-11-28
+
+Copyright (c) 2026 the h2l copyright holder ("Licensor"). All rights reserved.
+
+This Agreement governs the use of the h2l software, including the Docker images published at
+ghcr.io/dariuszkusz/h2l, their contents, documentation and updates (the "Software"). By installing,
+running or otherwise using the Software, you ("Licensee") agree to this Agreement. If you do not
+agree, do not use the Software.
+
+1. GRANT OF LICENSE
+   1.1 Free Plan. Subject to this Agreement, Licensor grants Licensee a non-exclusive,
+       non-transferable, non-sublicensable, revocable license to install and use the Software
+       free of charge, for internal business purposes, within the limits of the Free Plan as
+       enforced by the Software (currently: one active workflow connector, one active published
+       workflow process, one administrator account).
+   1.2 Paid Plans. Use beyond the Free Plan limits requires a valid license key issued by
+       Licensor for the specific instance, and is subject to the plan, term and fees agreed at
+       purchase. A license key is bound to one instance and may not be shared, copied to or used
+       on other instances except through Licensor's official license transfer process.
+
+2. RESTRICTIONS
+   Except as expressly permitted by mandatory applicable law, Licensee shall not, and shall not
+   permit any third party to:
+   (a) circumvent, disable, modify or interfere with any license verification, plan limit or
+       other technical protection measure of the Software, including by replacing, injecting or
+       configuring cryptographic keys, or by generating or using license keys not issued by
+       Licensor;
+   (b) decompile, disassemble, reverse engineer or attempt to derive the source code of the
+       Software, except to the extent such activity is expressly permitted by applicable law
+       (including Art. 6 of Directive 2009/24/EC and Art. 75 of the Polish Act on Copyright and
+       Related Rights) notwithstanding this limitation;
+   (c) modify, adapt, translate or create derivative works of the Software;
+   (d) distribute, sell, rent, lease, sublicense or otherwise make the Software or modified
+       images available to third parties, including by redistributing the Docker image;
+   (e) provide the Software to third parties as a hosted or managed service (SaaS) without a
+       separate written agreement with Licensor;
+   (f) remove or alter any proprietary notices, labels or marks.
+
+3. OWNERSHIP
+   The Software is licensed, not sold. Licensor retains all right, title and interest in and to
+   the Software, including all intellectual property rights. No rights are granted except as
+   expressly stated in this Agreement.
+
+4. THIRD-PARTY COMPONENTS
+   The Software includes third-party open-source components, each licensed under its own terms.
+   Such terms are not limited by this Agreement. A software bill of materials (SBOM) is published
+   with each official image.
+
+5. DATA
+   The Software is self-hosted. Licensee is the controller of all data processed by its instance
+   and is responsible for its lawful processing, including under the GDPR. The Software does not
+   send business or form data to Licensor. If online license refresh is enabled, the instance may
+   transmit only the license identifier, instance identifier and a random node identifier.
+
+6. UPDATES AND SUPPORT
+   Licensor may, but is not obliged to, provide updates. Support and service levels, if any, are
+   defined only in a separate agreement for paid plans.
+
+7. TERMINATION
+   This Agreement terminates automatically if Licensee breaches it. Paid-plan licenses also end
+   at the end of their term, subject to the grace period implemented in the Software. Upon
+   termination Licensee must stop using the Software beyond the Free Plan, or entirely in case of
+   breach. Licensee may at any time export or delete its own data. Sections 2, 3, 8, 9 and 10
+   survive termination.
+
+8. DISCLAIMER OF WARRANTY
+   TO THE MAXIMUM EXTENT PERMITTED BY LAW, THE SOFTWARE IS PROVIDED "AS IS" AND "AS AVAILABLE",
+   WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT. THE FREE PLAN IS PROVIDED WITHOUT ANY
+   WARRANTY.
+
+9. LIMITATION OF LIABILITY
+   TO THE MAXIMUM EXTENT PERMITTED BY LAW, LICENSOR SHALL NOT BE LIABLE FOR ANY INDIRECT,
+   INCIDENTAL, SPECIAL, CONSEQUENTIAL OR PUNITIVE DAMAGES, OR FOR LOSS OF PROFITS, DATA OR
+   BUSINESS, ARISING OUT OF OR RELATED TO THE SOFTWARE. LICENSOR'S TOTAL LIABILITY SHALL NOT
+   EXCEED THE FEES PAID BY LICENSEE FOR THE SOFTWARE IN THE TWELVE MONTHS PRECEDING THE CLAIM, OR
+   EUR 100 FOR THE FREE PLAN. NOTHING IN THIS AGREEMENT LIMITS LIABILITY THAT CANNOT BE LIMITED
+   UNDER APPLICABLE LAW, INCLUDING FOR WILFUL MISCONDUCT.
+
+10. GOVERNING LAW
+    This Agreement is governed by the laws of the Republic of Poland, excluding its conflict of
+    law rules and the UN Convention on Contracts for the International Sale of Goods. The courts
+    competent for Licensor's registered seat or residence have jurisdiction, unless mandatory law
+    provides otherwise.
+
+11. MISCELLANEOUS
+    If any provision is held unenforceable, the remaining provisions remain in effect. Licensor
+    may update this Agreement for future versions of the Software; the version included with a
+    given release applies to that release. For licensing enquiries, open an issue at
+    https://github.com/dariuszkusz/h2l/issues.
