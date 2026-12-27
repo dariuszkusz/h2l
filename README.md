@@ -39,18 +39,29 @@ The Free plan needs no registration and no license key. Paid plans are unlocked 
 All-in-one container with embedded PostgreSQL 17 and persistent storage in `/data`:
 
 ```bash
+# Create the keys once; an existing h2l.env is never overwritten
+[ -f h2l.env ] || (umask 077; printf 'JWT_SIGNING_KEY=%s\nENCRYPTION_AES_GCM_KEY=%s\n' \
+  "$(openssl rand -base64 48)" "$(openssl rand -base64 32)" > h2l.env)
+
 docker run -d \
   --name h2l \
   -p 8080:8080 \
   -v h2l_data:/data \
-  -e JWT_SIGNING_KEY="$(openssl rand -base64 48)" \
-  -e ENCRYPTION_AES_GCM_KEY="$(openssl rand -base64 32)" \
+  --env-file h2l.env \
   ghcr.io/dariuszkusz/h2l:latest
 ```
 
 Open **http://localhost:8080** and complete the setup wizard (language, first admin account, colour palette, optional SMTP and first workflow connector).
 
-> Keep `ENCRYPTION_AES_GCM_KEY` safe and constant — it encrypts connector secrets, sensitive form fields and attachments. Losing it makes that data unreadable.
+> **Back up `h2l.env`.** `ENCRYPTION_AES_GCM_KEY` encrypts connector secrets, sensitive form fields and attachments. Losing it makes that data unreadable.
+
+To upgrade, back up the `h2l_data` volume, then recreate the container with the same `h2l.env` and volume:
+
+```bash
+docker pull ghcr.io/dariuszkusz/h2l:latest
+docker stop h2l && docker rm h2l
+# then run the `docker run` command above again
+```
 
 ---
 
